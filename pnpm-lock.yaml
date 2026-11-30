@@ -14,7 +14,7 @@
 					"specifier": "^10.0.0",
 					"version": "10.0.0",
 				},
-				"@nuxt/devtools": "4.2.0",
+				"@nuxt/devtools": "4.2.2",
 				"@nuxt/eslint-config": {
 					"specifier": "^1.17.0",
 					"version": "1.17.0",
@@ -32,7 +32,7 @@
 					"version": "4.4.0",
 				},
 				"@types/node": {
-					"specifier": "^24.19.2",
+					"specifier": "^24.19.4",
 					"version": "24.19.4",
 				},
 				"@types/selenium-webdriver": {
@@ -44,8 +44,8 @@
 					"version": "8.2.4",
 				},
 				"browserstack-local": {
-					"specifier": "^1.5.16",
-					"version": "1.5.16",
+					"specifier": "^1.5.17",
+					"version": "1.5.17",
 				},
 				"eslint": {
 					"specifier": "^10.15.0",
@@ -3281,8 +3281,8 @@
 			"integrity": "sha512-GBzP8zOc7CGWyFQS6dv1lQz8VVpz5C2yRszbXufwG/9zhStTIH50EtD87NmWbTMwXDvZLNg8GIpb1UFdH93JCA==",
 		},
 
-		"@nuxt/devtools-assets@4.2.0": {
-			"integrity": "sha512-LcWNr1mFrX4DZu7I2bVW/hR1x1ydY2sj2GQWuCIq5hO48RRMxFDQw1LBpA1UzNPd3VfyXL/3Nka0sz7GLx2Ytw==",
+		"@nuxt/devtools-assets@4.2.2": {
+			"integrity": "sha512-/qN0RrnkE0VhQZmYVH8wbAcKydMLjEWqwjTAmBdecjHWtFnnQqIj4WegbirTn3skmpPmf2HD/subJqGm3SCpNg==",
 		},
 
 		"@nuxt/devtools-kit@3.4.4": {
@@ -3335,8 +3335,8 @@
 			},
 		},
 
-		"@nuxt/devtools-kit@4.2.0": {
-			"integrity": "sha512-HU4RUZIp7i+5oVnnxOFoSGuWdKGjHfVz2azGb0vSpjLy65/gmBjiYVvFdxfDSg4152e16BAk1qQgGrfMJ2WjWA==",
+		"@nuxt/devtools-kit@4.2.2": {
+			"integrity": "sha512-IFKt31lUvn30u/9lvAcTNS9DRUTGM4I+rPK18K1vRQGBbjOrQr2NYYZbtvFKX2xTAVs4BkrqGN+ScmrqLzHhwg==",
 			"peerDependencies": {
 				"@nuxt/kit": {
 					"specifier": "^4.0.0-0 || ^5.0.0-0",
@@ -3367,7 +3367,7 @@
 			"peerDependencies": {
 				"@nuxt/devtools": {
 					"specifier": "*",
-					"version": "4.2.0",
+					"version": "4.2.2",
 					"optional": true,
 				},
 				"@nuxt/kit": {
@@ -3381,8 +3381,8 @@
 			},
 		},
 
-		"@nuxt/devtools@4.2.0": {
-			"integrity": "sha512-q77yk4pHMBNKC1X0LKP5BvwoIij1ROevt83nHxDB91KquCeet9OeUtK+NMqqZvOJXurNRgjEcYamc5PbLJ206g==",
+		"@nuxt/devtools@4.2.2": {
+			"integrity": "sha512-i/NQNXZfDKTaWc+rMK0So41JdTzEIizDIEfK5A2jhPrfOMkUlYMA0GHpQprv6akwbfEaR8pazLmii4tdp0dq1Q==",
 			"peerDependencies": {
 				"@devframes/agentic": {
 					"version": "1.4.0",
@@ -3453,8 +3453,8 @@
 				"@devframes/plugin-code-server": "1.4.0",
 				"@devframes/plugin-data-inspector": "1.4.0",
 				"@devframes/plugin-og": "1.4.0",
-				"@nuxt/devtools-assets": "4.2.0",
-				"@nuxt/devtools-kit": "4.2.0",
+				"@nuxt/devtools-assets": "4.2.2",
+				"@nuxt/devtools-kit": "4.2.2",
 				"@vitejs/devtools": "0.8.3",
 				"@vitejs/devtools-kit": "0.8.3",
 				"consola": "3.4.2",
@@ -6474,8 +6474,8 @@
 			},
 		},
 
-		"browserstack-local@1.5.16": {
-			"integrity": "sha512-WExfBqEId4t0pmJqmskrdV26OUXxcWEu3ciEbPV6RWY1ZoiofoV5+vEJT7fNXqghxA7iqDiIorsegPpvuxWdOQ==",
+		"browserstack-local@1.5.17": {
+			"integrity": "sha512-pW/8wTg6JarYGEHIwfNmc1OOXFuS/XBA933Dft2l+Ok3m6X94rXODjYncSdsH43qgglGUnkKFPcpkpNQoYtB9g==",
 			"peerDependencies": {
 				"supports-color": {
 					"version": "10.2.2",
@@ -10296,7 +10296,7 @@
 					"below": true,
 				},
 				"@nuxt/devtools": {
-					"version": "4.2.0",
+					"version": "4.2.2",
 					"below": true,
 				},
 				"@oxc-project/types": {

@@ -60,7 +60,7 @@ catalogs:
     '@unhead/vue': 3.5.3
     '@vitejs/plugin-legacy': ^8.2.4
     browserstack-local: ^1.5.17
-    eslint: ^10.15.0
+    eslint: ^10.16.0
     get-port-please: ^3.2.0
     node-html-parser: ^9.0.7
     nuxt: ^4.7.0
@@ -74,7 +74,7 @@ catalogs:
     # eslint-disable-next-line pnpm/yaml-no-duplicate-catalog-item
     '@vitejs/plugin-legacy': ^8.2.4
     # eslint-disable-next-line pnpm/yaml-no-duplicate-catalog-item
-    nuxt: npm:nuxt-nightly@5.0.0-2611251439-b19192b
+    nuxt: npm:nuxt-nightly@5.0.0-2611271904-f3ff1d5
   polyfills:
     event-target-shim: ^6.0.2
   prod:

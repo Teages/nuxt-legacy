@@ -48,8 +48,8 @@
 					"version": "1.5.17",
 				},
 				"eslint": {
-					"specifier": "^10.15.0",
-					"version": "10.15.0",
+					"specifier": "^10.16.0",
+					"version": "10.16.0",
 				},
 				"get-port-please": {
 					"specifier": "^3.2.0",
@@ -190,7 +190,7 @@
 				},
 				"eslint": {
 					"specifier": "^9.10.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"eslint-plugin-astro": {
 					"specifier": ">=1.2.0",
@@ -2324,7 +2324,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 					"optional": true,
 				},
 				"oxlint": {
@@ -2857,7 +2857,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^6.0.0 || ^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 			"dependencies": {
@@ -2872,7 +2872,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^6.0.0 || ^7.0.0 || >=8.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 			"dependencies": {
@@ -2891,7 +2891,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^8.40 || 9 || 10",
-					"version": "10.15.0",
+					"version": "10.16.0",
 					"optional": true,
 				},
 			},
@@ -2900,8 +2900,8 @@
 			},
 		},
 
-		"@eslint/config-array@0.23.6": {
-			"integrity": "sha512-WrTH7nioI9QPY4NZGnsywmecswJdgeq4BCM76qok9VgjTO29ZgUzUvcuJLVPYVQM4uDbaPBU0M33R9DIxI8X3w==",
+		"@eslint/config-array@0.23.7": {
+			"integrity": "sha512-Ix1tmZjA7/OmE7ROAfORe83hVnqlDzLpZVHFjHQt5mvLm1U03qMexpaxKqFIL362QV32SoPaZqmKQr3tdqFY2w==",
 			"engines": {"node": "^20.19.0 || ^22.13.0 || >=24"},
 			"peerDependencies": {
 				"supports-color": {
@@ -2955,7 +2955,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 					"optional": true,
 				},
 			},
@@ -3491,7 +3491,7 @@
 				},
 				"eslint": {
 					"specifier": "^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"eslint-plugin-format": {
 					"specifier": "*",
@@ -3536,7 +3536,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"supports-color": {
 					"version": "10.2.2",
@@ -4150,7 +4150,7 @@
 					"below": true,
 				},
 				"eslint": {
-					"version": "10.15.0",
+					"version": "10.16.0",
 					"below": true,
 				},
 				"giget": {
@@ -4896,7 +4896,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 			"dependencies": {
@@ -5017,7 +5017,7 @@
 				},
 				"eslint": {
 					"specifier": "^8.57.0 || ^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"supports-color": {
 					"version": "10.2.2",
@@ -5046,7 +5046,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^8.57.0 || ^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"supports-color": {
 					"version": "10.2.2",
@@ -5112,7 +5112,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^8.57.0 || ^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"supports-color": {
 					"version": "10.2.2",
@@ -5173,7 +5173,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^8.57.0 || ^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"supports-color": {
 					"version": "10.2.2",
@@ -5699,7 +5699,7 @@
 				},
 				"eslint": {
 					"specifier": ">=8.57.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"supports-color": {
 					"version": "10.2.2",
@@ -7344,7 +7344,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": ">=6.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 			"dependencies": {
@@ -7357,7 +7357,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^9.5.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 			"dependencies": {
@@ -7399,7 +7399,7 @@
 				},
 				"eslint": {
 					"specifier": "*",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"jsonc-eslint-parser": {
 					"specifier": "^2.4.0 || ^3.0.0",
@@ -7416,7 +7416,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "*",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 		},
@@ -7426,7 +7426,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "*",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 		},
@@ -7445,7 +7445,7 @@
 				},
 				"eslint": {
 					"specifier": "*",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 			"dependencies": {
@@ -7459,7 +7459,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": ">=8",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 			"dependencies": {
@@ -7475,7 +7475,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 		},
@@ -7491,7 +7491,7 @@
 				},
 				"eslint": {
 					"specifier": "^8.57.0 || ^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"eslint-import-resolver-node": {
 					"specifier": "*",
@@ -7523,7 +7523,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"supports-color": {
 					"version": "10.2.2",
@@ -7554,7 +7554,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"supports-color": {
 					"version": "10.2.2",
@@ -7592,7 +7592,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": ">=9.38.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 			"dependencies": {
@@ -7614,7 +7614,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": ">=8.57.1",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"ts-declaration-location": {
 					"specifier": "^1.0.6",
@@ -7650,7 +7650,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^8.45.0 || ^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 					"optional": true,
 				},
 				"supports-color": {
@@ -7674,7 +7674,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 			"dependencies": {
@@ -7695,7 +7695,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": ">=9.38.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 			"dependencies": {
@@ -7715,7 +7715,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": ">=9.38.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"supports-color": {
 					"version": "10.2.2",
@@ -7737,7 +7737,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": ">=10.4",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 			"dependencies": {
@@ -7770,7 +7770,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": ">=10.4",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"supports-color": {
 					"version": "10.2.2",
@@ -7818,7 +7818,7 @@
 				},
 				"eslint": {
 					"specifier": "^10.0.0 || ^9.0.0 || ^8.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 		},
@@ -7839,7 +7839,7 @@
 				},
 				"eslint": {
 					"specifier": "^8.57.0 || ^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"vue-eslint-parser": {
 					"specifier": "^10.3.0",
@@ -7862,7 +7862,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": ">=9.38.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 			"dependencies": {
@@ -7885,7 +7885,7 @@
 				},
 				"eslint": {
 					"specifier": ">=9.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 			},
 		},
@@ -7916,8 +7916,8 @@
 			"engines": {"node": "^20.19.0 || ^22.13.0 || >=24"},
 		},
 
-		"eslint@10.15.0": {
-			"integrity": "sha512-+5Wg4p+ze3sG1WErYgUO/3H1IQIfFBymVUA0Fo/XTeBOLS6UQIUekpSJ8sdRkn7O7wjh84b55w/roqavH2aScg==",
+		"eslint@10.16.0": {
+			"integrity": "sha512-Xu3PRLG/wCaZWZ20gkExUcNqL2mWWsXTR+Lln3Sof4Y9WuA678fH9hrlQ8B6UNwbTnsKdDdBYOd2jxtycXVTGQ==",
 			"engines": {"node": "^20.19.0 || ^22.13.0 || >=24"},
 			"hasBin": true,
 			"peerDependencies": {
@@ -7934,7 +7934,7 @@
 			"dependencies": {
 				"@eslint-community/eslint-utils": "4.10.1",
 				"@eslint-community/regexpp": "4.12.3",
-				"@eslint/config-array": "0.23.6",
+				"@eslint/config-array": "0.23.7",
 				"@eslint/config-helpers": "0.7.0",
 				"@eslint/core": "1.2.1",
 				"@eslint/plugin-kit": "0.7.3",
@@ -10345,7 +10345,7 @@
 					"below": true,
 				},
 				"eslint": {
-					"version": "10.15.0",
+					"version": "10.16.0",
 					"below": true,
 				},
 				"giget": {
@@ -12721,7 +12721,7 @@
 				},
 				"eslint": {
 					"specifier": ">=9.39.4",
-					"version": "10.15.0",
+					"version": "10.16.0",
 					"optional": true,
 				},
 				"meow": {
@@ -13035,7 +13035,7 @@
 			"peerDependencies": {
 				"eslint": {
 					"specifier": "^8.57.0 || ^9.0.0 || ^10.0.0",
-					"version": "10.15.0",
+					"version": "10.16.0",
 				},
 				"supports-color": {
 					"version": "10.2.2",

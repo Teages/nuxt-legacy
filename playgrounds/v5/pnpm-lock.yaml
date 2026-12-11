@@ -14,7 +14,7 @@
 					"specifier": "^8.2.4",
 					"version": "8.2.4",
 				},
-				"nuxt": "npm:nuxt-nightly@5.0.0-2611251439-b19192b",
+				"nuxt": "npm:nuxt-nightly@5.0.0-2611271904-f3ff1d5",
 			},
 			"polyfills": {
 				"event-target-shim": {
@@ -1608,7 +1608,7 @@
 			"integrity": "sha512-J3Hq8IO1U5RoQrCH4Av/oOBmXg+2CvHzNjo+12ALhUlHpR6omQf02AVHY+IhEvf2iPeLFiEScQSzikJX7fXO8w==",
 			"peerDependencies": {
 				"@nuxt/schema": {
-					"version": "@nuxt/schema-nightly@5.0.0-2611251439-b19192b",
+					"version": "@nuxt/schema-nightly@5.0.0-2611271904-f3ff1d5",
 					"below": true,
 				},
 				"confbox": {
@@ -1674,15 +1674,6 @@
 			},
 		},
 
-		"@emnapi/core@2.0.0-beta.2": {
-			"integrity": "sha512-MzCVoWtcg4Pm2B3je5mMvYMvj3MmBKw+fU7vbsJc9/iT8ip6/eYIHo/Dsm/mr+wsHB6SEyJDuxB09Yy6r/8+4A==",
-			"optional": true,
-			"dependencies": {
-				"@emnapi/wasi-threads": "2.2.0",
-				"tslib": "2.8.1",
-			},
-		},
-
 		"@emnapi/runtime@1.11.2": {
 			"integrity": "sha512-kyOl3X0DuTiT1h2ft8r2fYO8JYtU9a9Xis/zBSiGArNaagCOWx90N1k2wxp18czFDH+OgcWGb5ZP/XMt3dcyPA==",
 			"optional": true,
@@ -1691,24 +1682,8 @@
 			},
 		},
 
-		"@emnapi/runtime@2.0.0-beta.2": {
-			"integrity": "sha512-JcrSPzPvZuNZvJqPTF9Fw25LbOJ8avzFVlaf2grmH4Cku0oGP47tRgqPZadcfj3YoZMHkFVnCYFbQM8I+i5QEw==",
-			"optional": true,
-			"dependencies": {
-				"tslib": "2.8.1",
-			},
-		},
-
 		"@emnapi/wasi-threads@1.2.2": {
 			"integrity": "sha512-c95qOXkHdydNKhscBTebqEC1CVAZpyqOfVfBzQ1qgzyl3gfeldUjIggDbIZgDKsHLgnsM+igH7TJ/eAasaVuMA==",
-			"optional": true,
-			"dependencies": {
-				"tslib": "2.8.1",
-			},
-		},
-
-		"@emnapi/wasi-threads@2.2.0": {
-			"integrity": "sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==",
 			"optional": true,
 			"dependencies": {
 				"tslib": "2.8.1",
@@ -1972,39 +1947,23 @@
 			"integrity": "sha512-mRyDmEw9/fCDXCGfL1sbgIw/GUK0PVxRW4YwgPN61F3LQ+fSyoBFarJVzgGyhF6kRzEQZ0FejDqm4WLXSeqQmw==",
 			"engines": {"node": "^20.19.0 || ^22.13.0 || >=23.5.0"},
 			"peerDependencies": {
-				"@emnapi/core": "^1.7.1 || 2.0.0-beta.2",
-				"@emnapi/runtime": "^1.7.1 || 2.0.0-beta.2",
+				"@emnapi/core": {
+					"specifier": "^1.7.1 || 2.0.0-beta.2",
+					"version": "1.11.2",
+				},
+				"@emnapi/runtime": {
+					"specifier": "^1.7.1 || 2.0.0-beta.2",
+					"version": "1.11.2",
+				},
 			},
 			"optional": true,
 			"dependencies": {
 				"@tybys/wasm-util": "0.10.3",
 			},
-			"snapshots": [
-				{
-					"peerDependencies": {
-						"@emnapi/core": {
-							"version": "1.11.2",
-						},
-						"@emnapi/runtime": {
-							"version": "1.11.2",
-						},
-					},
-				},
-				{
-					"peerDependencies": {
-						"@emnapi/core": {
-							"version": "2.0.0-beta.2",
-						},
-						"@emnapi/runtime": {
-							"version": "2.0.0-beta.2",
-						},
-					},
-				},
-			],
 		},
 
-		"@nuxt/cli-nightly@4.1.0-2611281345-d545d99": {
-			"integrity": "sha512-Io6Psq1rNjZyANPBEBFXzQcAKPryXNWR5Z/fFU4k7duuTJ53yOelY+pD8+qbjBfm27+zuBFV/ZrYCMqUbv9bVg==",
+		"@nuxt/cli-nightly@4.1.1-2611292259-9fed859": {
+			"integrity": "sha512-uYBCf2VfNlOMrg+Ycx7e0NOmFZ9AfVGMGdjZ7VtyBcWmuOOrx5mPecbBEYKY/0UsBE870GdLTfov1s2nux6gTQ==",
 			"engines": {"node": "^22.21.0 || ^24.11.0 || >=26.0.0"},
 			"hasBin": true,
 			"peerDependencies": {
@@ -2014,7 +1973,7 @@
 				},
 				"@nuxt/schema": {
 					"specifier": "^3.0.0 || ^4.0.0",
-					"version": "@nuxt/schema-nightly@5.0.0-2611251439-b19192b",
+					"version": "@nuxt/schema-nightly@5.0.0-2611271904-f3ff1d5",
 					"optional": true,
 				},
 				"jiti": {
@@ -2077,7 +2036,7 @@
 				},
 				"@nuxt/kit": {
 					"specifier": "^4.0.0-0 || ^5.0.0-0",
-					"version": "@nuxt/kit-nightly@5.0.0-2611251439-b19192b",
+					"version": "@nuxt/kit-nightly@5.0.0-2611271904-f3ff1d5",
 				},
 			},
 			"dependencies": {
@@ -2086,114 +2045,13 @@
 			},
 		},
 
-		"@nuxt/kit-nightly@5.0.0-2611251439-b19192b": {
-			"integrity": "sha512-rZJZpYSDBUi6I5q4u0nsFD6PGbVT9TN98X6rJwNnt1DFSEyHuMGjMQQV+rGgPWtd4l06Acr/MQ8Dhhy1p/Za5A==",
+		"@nuxt/kit-nightly@5.0.0-2611271904-f3ff1d5": {
+			"integrity": "sha512-BLBXaqz3AA3ytrk26OMAWHg2ZIOrbKdzeoTUE7nkLZP4q72yXonkXcK8KMDv9EHhD2ZL3pkAyklkd9HVUBPjCw==",
 			"engines": {"node": "^20.19.0 || >=22.12.0"},
 			"peerDependencies": {
 				"@nuxt/schema": {
-					"specifier": "npm:@nuxt/schema-nightly@5.0.0-2611251439-b19192b",
-					"version": "@nuxt/schema-nightly@5.0.0-2611251439-b19192b",
-					"optional": true,
-				},
-				"confbox": {
-					"specifier": ">=0.1.0",
-					"version": "0.3.2",
-					"optional": true,
-				},
-				"dotenv": {
-					"specifier": "*",
-					"version": "17.3.1",
-					"optional": true,
-				},
-				"giget": {
-					"specifier": ">=3.1.0",
-					"version": "3.3.0",
-					"optional": true,
-				},
-				"jiti": {
-					"specifier": "^2.0.0",
-					"version": "2.7.0",
-					"optional": true,
-				},
-				"magic-string": {
-					"version": "1.4.5",
-					"below": true,
-				},
-				"mlly": {
-					"specifier": "^1.2.0",
-					"version": "1.8.2",
-					"optional": true,
-				},
-				"oxc-parser": {
-					"specifier": ">=0.56.0",
-					"version": "0.140.0",
-					"optional": true,
-				},
-				"rolldown": {
-					"specifier": ">=1.0.0",
-					"optional": true,
-				},
-			},
-			"dependencies": {
-				"consola": "3.4.2",
-				"defu": "6.1.7",
-				"destr": "2.0.5",
-				"errx": "0.2.2",
-				"exsolve": "1.2.0",
-				"ignore": "7.0.17",
-				"klona": "2.0.6",
-				"microdiff": "1.6.0",
-				"nostics": "1.4.0",
-				"package-manager-detector": "1.9.0",
-				"pathe": "2.0.3",
-				"rc9": "3.1.0",
-				"rou3": "1.0.0",
-				"scule": "1.3.0",
-				"std-env": "4.3.0",
-				"tinyexec": "1.3.1",
-				"tinyglobby": "0.2.17",
-				"unctx": "3.0.1",
-				"verkit": "0.5.0",
-			},
-			"snapshots": [
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.2.19",
-						},
-						"unplugin": {
-							"version": "3.7.0",
-							"with": {
-								"rolldown": "1.2.19",
-							},
-							"below": true,
-						},
-					},
-				},
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.3.4",
-						},
-						"unplugin": {
-							"version": "3.7.0",
-							"with": {
-								"rolldown": "1.3.4",
-							},
-							"below": true,
-						},
-					},
-				},
-			],
-		},
-
-		"@nuxt/kit@4.7.0": {
-			"integrity": "sha512-78NsjcazI8PQPE0H8+mx+0c4Wm1GlvM5Oxj60sCHil0TUjTMjqRVMoORgJLPyPulMhD2Ih1rEZh5TEvXkytdLA==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"peerDependencies": {
-				"@nuxt/schema": {
-					"specifier": "^3.0.0 || ^4.0.0 || ^5.0.0-0",
-					"version": "@nuxt/schema-nightly@5.0.0-2611251439-b19192b",
+					"specifier": "npm:@nuxt/schema-nightly@5.0.0-2611271904-f3ff1d5",
+					"version": "@nuxt/schema-nightly@5.0.0-2611271904-f3ff1d5",
 					"optional": true,
 				},
 				"confbox": {
@@ -2263,8 +2121,84 @@
 			},
 		},
 
-		"@nuxt/nitro-server-nightly@5.0.0-2611251439-b19192b": {
-			"integrity": "sha512-lrZ/No/XIwDDpxWntbE1qbmyuzbYZ18nFbX1+i8vjmUAAYyo3MvC+n4gXDbGEac7YJgOpY+Nq4I7DmdBpFJsHA==",
+		"@nuxt/kit@4.7.0": {
+			"integrity": "sha512-78NsjcazI8PQPE0H8+mx+0c4Wm1GlvM5Oxj60sCHil0TUjTMjqRVMoORgJLPyPulMhD2Ih1rEZh5TEvXkytdLA==",
+			"engines": {"node": "^20.19.0 || >=22.12.0"},
+			"peerDependencies": {
+				"@nuxt/schema": {
+					"specifier": "^3.0.0 || ^4.0.0 || ^5.0.0-0",
+					"version": "@nuxt/schema-nightly@5.0.0-2611271904-f3ff1d5",
+					"optional": true,
+				},
+				"confbox": {
+					"specifier": ">=0.1.0",
+					"version": "0.3.2",
+					"optional": true,
+				},
+				"dotenv": {
+					"specifier": "*",
+					"version": "17.3.1",
+					"optional": true,
+				},
+				"giget": {
+					"specifier": ">=3.1.0",
+					"version": "3.3.0",
+					"optional": true,
+				},
+				"jiti": {
+					"specifier": "^2.0.0",
+					"version": "2.7.0",
+					"optional": true,
+				},
+				"magic-string": {
+					"version": "1.4.5",
+					"below": true,
+				},
+				"mlly": {
+					"specifier": "^1.2.0",
+					"version": "1.8.2",
+					"optional": true,
+				},
+				"oxc-parser": {
+					"specifier": ">=0.56.0",
+					"version": "0.140.0",
+					"optional": true,
+				},
+				"rolldown": {
+					"specifier": ">=1.0.0",
+					"version": "1.3.4",
+					"optional": true,
+				},
+				"unplugin": {
+					"version": "3.7.0",
+					"below": true,
+				},
+			},
+			"dependencies": {
+				"consola": "3.4.2",
+				"defu": "6.1.7",
+				"destr": "2.0.5",
+				"errx": "0.2.2",
+				"exsolve": "1.2.0",
+				"ignore": "7.0.17",
+				"klona": "2.0.6",
+				"microdiff": "1.6.0",
+				"nostics": "1.4.0",
+				"package-manager-detector": "1.9.0",
+				"pathe": "2.0.3",
+				"rc9": "3.1.0",
+				"rou3": "1.0.0",
+				"scule": "1.3.0",
+				"std-env": "4.3.0",
+				"tinyexec": "1.3.1",
+				"tinyglobby": "0.2.17",
+				"unctx": "3.0.1",
+				"verkit": "0.5.0",
+			},
+		},
+
+		"@nuxt/nitro-server-nightly@5.0.0-2611271904-f3ff1d5": {
+			"integrity": "sha512-jLgqmy0IlpOLEcPRpzm3y0fFLNofHWe1FsyctB1KESGW7A0QuVoRO8MLoPCOy2ngxVUoICqDj3sfQJMV+xZB1w==",
 			"engines": {"node": "^22.22.0 || ^24.15.0 || >=26.0.0"},
 			"peerDependencies": {
 				"@babel/plugin-proposal-decorators": {
@@ -2277,7 +2211,7 @@
 					"optional": true,
 				},
 				"@nuxt/schema": {
-					"version": "@nuxt/schema-nightly@5.0.0-2611251439-b19192b",
+					"version": "@nuxt/schema-nightly@5.0.0-2611271904-f3ff1d5",
 					"below": true,
 				},
 				"@oxc-project/types": {
@@ -2321,8 +2255,8 @@
 					"below": true,
 				},
 				"nuxt": {
-					"specifier": "npm:nuxt-nightly@5.0.0-2611251439-b19192b",
-					"version": "nuxt-nightly@5.0.0-2611251439-b19192b",
+					"specifier": "npm:nuxt-nightly@5.0.0-2611271904-f3ff1d5",
+					"version": "nuxt-nightly@5.0.0-2611271904-f3ff1d5",
 				},
 				"oxc-parser": {
 					"version": "0.140.0",
@@ -2339,7 +2273,7 @@
 			},
 			"dependencies": {
 				"@jridgewell/sourcemap-codec": "1.6.0",
-				"@nuxt/kit": "@nuxt/kit-nightly@5.0.0-2611251439-b19192b",
+				"@nuxt/kit": "@nuxt/kit-nightly@5.0.0-2611271904-f3ff1d5",
 				"@unhead/vue": "3.5.3",
 				"consola": "3.4.2",
 				"defu": "6.1.7",
@@ -2360,7 +2294,7 @@
 				"ofetch": "2.0.0-alpha.3",
 				"ohash": "2.0.12",
 				"pathe": "2.0.3",
-				"rolldown": "1.2.19",
+				"rolldown": "1.3.4",
 				"rou3": "1.0.0",
 				"srvx": "1.0.8",
 				"std-env": "4.3.0",
@@ -2375,16 +2309,11 @@
 			},
 		},
 
-		"@nuxt/schema-nightly@5.0.0-2611251439-b19192b": {
-			"integrity": "sha512-SznFK+CvnrmNvJSygJxIDprHpjkK/GemrUsqGAB88kKiSGadVlVsu02Mj+eJU3d9KNtg+USvI3r5oPnVomorMg==",
+		"@nuxt/schema-nightly@5.0.0-2611271904-f3ff1d5": {
+			"integrity": "sha512-sFkcronhQVI69PotVksRlngG2Bjo7l2RJ7v8lYKmYtc0KjkeAqMXuhBXg9VWhrQQG2M38NqiEIB4fBP8s67MUw==",
 			"engines": {"node": "^14.18.0 || >=16.10.0"},
 			"dependencies": {
-				"@vue/shared": "3.5.46",
-				"defu": "6.1.7",
-				"nostics": "1.4.0",
-				"pathe": "2.0.3",
 				"pkg-types": "2.4.0",
-				"std-env": "4.3.0",
 			},
 		},
 
@@ -2395,7 +2324,7 @@
 			"peerDependencies": {
 				"@nuxt/kit": {
 					"specifier": ">=3.0.0",
-					"version": "@nuxt/kit-nightly@5.0.0-2611251439-b19192b",
+					"version": "@nuxt/kit-nightly@5.0.0-2611271904-f3ff1d5",
 				},
 			},
 			"dependencies": {
@@ -2406,8 +2335,8 @@
 			},
 		},
 
-		"@nuxt/vite-builder-nightly@5.0.0-2611251439-b19192b": {
-			"integrity": "sha512-isj02x6tsCkQuRgZ3aPpPmomrUob8EoO3TW5tPk6FP+jnaJrQ6q2SNp+bKAIzjj5YvCCQQJqdHtoQ23Pl8/dLA==",
+		"@nuxt/vite-builder-nightly@5.0.0-2611271904-f3ff1d5": {
+			"integrity": "sha512-jlVan/4s6hhG2g65KCKeLarObPbE0BLfKwnD6ScAwBcgwsMbvkmEYKHBFV3RvixqwVUfOWN0skf/jrN4uN3aIA==",
 			"engines": {"node": "^22.22.0 || ^24.15.0 || >=26.0.0"},
 			"peerDependencies": {
 				"@babel/plugin-proposal-decorators": {
@@ -2420,7 +2349,7 @@
 					"optional": true,
 				},
 				"@nuxt/schema": {
-					"version": "@nuxt/schema-nightly@5.0.0-2611251439-b19192b",
+					"version": "@nuxt/schema-nightly@5.0.0-2611271904-f3ff1d5",
 					"below": true,
 				},
 				"@vitejs/plugin-vue-jsx": {
@@ -2471,8 +2400,8 @@
 					"below": true,
 				},
 				"nuxt": {
-					"specifier": "npm:nuxt-nightly@5.0.0-2611251439-b19192b",
-					"version": "nuxt-nightly@5.0.0-2611251439-b19192b",
+					"specifier": "npm:nuxt-nightly@5.0.0-2611271904-f3ff1d5",
+					"version": "nuxt-nightly@5.0.0-2611271904-f3ff1d5",
 				},
 				"oxc-parser": {
 					"version": "0.140.0",
@@ -2508,7 +2437,7 @@
 				},
 			},
 			"dependencies": {
-				"@nuxt/kit": "@nuxt/kit-nightly@5.0.0-2611251439-b19192b",
+				"@nuxt/kit": "@nuxt/kit-nightly@5.0.0-2611271904-f3ff1d5",
 				"@vitejs/plugin-vue": "6.0.11",
 				"clickable-path": "0.1.1",
 				"consola": "3.4.2",
@@ -2536,12 +2465,12 @@
 			},
 		},
 
-		"@nuxt/vite-server-nightly@5.0.0-2611251439-b19192b": {
-			"integrity": "sha512-Y/YlORenB19k6erRSRzrs6SR3IQz8jbqludzoHXoBhSAFQLVQqJElj+6tVeawG0+b31NrYFeGS10mhvWST3dNA==",
+		"@nuxt/vite-server-nightly@5.0.0-2611271904-f3ff1d5": {
+			"integrity": "sha512-nc/Lny2HwFBc2h3Gftov7PbtSnXHYnyyVvHW8NWJx8F4i6DaOahZnj4+FdrND5r0jcJ8Zd7b3JLZr8l43f+m9g==",
 			"engines": {"node": "^22.22.0 || ^24.15.0 || >=26.0.0"},
 			"peerDependencies": {
 				"@nuxt/schema": {
-					"version": "@nuxt/schema-nightly@5.0.0-2611251439-b19192b",
+					"version": "@nuxt/schema-nightly@5.0.0-2611271904-f3ff1d5",
 					"below": true,
 				},
 				"confbox": {
@@ -2569,8 +2498,8 @@
 					"below": true,
 				},
 				"nuxt": {
-					"specifier": "npm:nuxt-nightly@5.0.0-2611251439-b19192b",
-					"version": "nuxt-nightly@5.0.0-2611251439-b19192b",
+					"specifier": "npm:nuxt-nightly@5.0.0-2611271904-f3ff1d5",
+					"version": "nuxt-nightly@5.0.0-2611271904-f3ff1d5",
 				},
 				"oxc-parser": {
 					"version": "0.140.0",
@@ -2585,12 +2514,12 @@
 					"below": true,
 				},
 				"vite": {
-					"specifier": "^8.3.8",
+					"specifier": "^8.4.0",
 					"version": "8.4.0",
 				},
 			},
 			"dependencies": {
-				"@nuxt/kit": "@nuxt/kit-nightly@5.0.0-2611251439-b19192b",
+				"@nuxt/kit": "@nuxt/kit-nightly@5.0.0-2611271904-f3ff1d5",
 				"defu": "6.1.7",
 				"exsolve": "1.2.0",
 				"mocked-exports": "0.1.1",
@@ -2779,10 +2708,6 @@
 			"optional": true,
 		},
 
-		"@oxc-project/types@0.156.0": {
-			"integrity": "sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw==",
-		},
-
 		"@oxc-project/types@0.160.0": {
 			"integrity": "sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA==",
 		},
@@ -2924,26 +2849,10 @@
 			},
 		},
 
-		"@rolldown/binding-android-arm-eabi@1.2.19": {
-			"integrity": "sha512-e+Ebe0WT+9tbXmNKPIiC8YrWAHYwug3m6i4p3rZGGulfZri1jtI4HslT+OZnFf/OIHowWF71DTlHwXBP2SiA7A==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["arm"],
-			"os": ["android"],
-			"optional": true,
-		},
-
 		"@rolldown/binding-android-arm-eabi@1.3.4": {
 			"integrity": "sha512-xCW8CkL/ualx/SbYqeG9iK87lJCZGDQ0soE+kaORJ0Bd+pHALyE4qK7BStmEAyYWLEzZ3/biSIpA6/7GDFvzIg==",
 			"engines": {"node": "^20.19.0 || >=22.12.0"},
 			"cpu": ["arm"],
-			"os": ["android"],
-			"optional": true,
-		},
-
-		"@rolldown/binding-android-arm64@1.2.19": {
-			"integrity": "sha512-hOombrTJ+szt2ciEzS7oCA78lMPBgF5UMQWCJIyNfnrI7GLl8HYoFqCnpL2gcPOaXMqryGCU5ExdQKyDDcC+yA==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["arm64"],
 			"os": ["android"],
 			"optional": true,
 		},
@@ -2956,26 +2865,10 @@
 			"optional": true,
 		},
 
-		"@rolldown/binding-darwin-arm64@1.2.19": {
-			"integrity": "sha512-XoMA2pwCKGTQzUjPgtRwkedH4WmXhdIPKT6l6oOxd1PUbNodGI6DcBekgN7EC//+x3pfBYX/qL1gNmZAqivw5g==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["arm64"],
-			"os": ["darwin"],
-			"optional": true,
-		},
-
 		"@rolldown/binding-darwin-arm64@1.3.4": {
 			"integrity": "sha512-RCgxTI4AJQxhVF//BI3ImQOsXTHrF4Eg+f99jBy8WoETA2kSEGFxpnrVmW0leQq/2aBR4R5AC6csmy3rc66e3Q==",
 			"engines": {"node": "^20.19.0 || >=22.12.0"},
 			"cpu": ["arm64"],
-			"os": ["darwin"],
-			"optional": true,
-		},
-
-		"@rolldown/binding-darwin-x64@1.2.19": {
-			"integrity": "sha512-zo8EsSSwMZCY/e+fRnGaX02YGgvJD0yvhNi/9hpGPA2MJ9ZF8dPCw75UGfpI6OpQ/myR/dIYmogRvqiZD0TrXg==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["x64"],
 			"os": ["darwin"],
 			"optional": true,
 		},
@@ -2988,14 +2881,6 @@
 			"optional": true,
 		},
 
-		"@rolldown/binding-freebsd-x64@1.2.19": {
-			"integrity": "sha512-O8ISAOfI1nj7AuBPd30FSF47z7f7lzlk5poQVGgiikvQuGEBFYvW8ki+UEnT+YJPnNGjQzn304klt4O9FUE7mA==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["x64"],
-			"os": ["freebsd"],
-			"optional": true,
-		},
-
 		"@rolldown/binding-freebsd-x64@1.3.4": {
 			"integrity": "sha512-upP6g7ZIRy5by1RDQ/EphHIdJ5xK0eUD7sUgfZFWJ49s4XdbYsIvIlAPtrFpayR70Hhf9J22lb4Pm8/9FhrZmg==",
 			"engines": {"node": "^20.19.0 || >=22.12.0"},
@@ -3004,28 +2889,11 @@
 			"optional": true,
 		},
 
-		"@rolldown/binding-linux-arm-gnueabihf@1.2.19": {
-			"integrity": "sha512-/lYCba5NO0yq4S0jGMH8QTBtkvQxoXjoQWzF5BcWp9MjB9jxVRD1GQDNofkVjcOj30DWyhLIN/4Oe60JKzaONw==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["arm"],
-			"os": ["linux"],
-			"optional": true,
-		},
-
 		"@rolldown/binding-linux-arm-gnueabihf@1.3.4": {
 			"integrity": "sha512-SAX5C5+poMLCxu8dkPF6h5yst40rkzs+9Y3cbPn2OFSydmHjAEprrGi64zGgnYyPIVZfdGUFqJ2fJbfbnHI+mA==",
 			"engines": {"node": "^20.19.0 || >=22.12.0"},
 			"cpu": ["arm"],
 			"os": ["linux"],
-			"optional": true,
-		},
-
-		"@rolldown/binding-linux-arm64-gnu@1.2.19": {
-			"integrity": "sha512-pm/apFMBnSbFb3O6nG5pHO1iqHhZrjGDFEjSm+ot9J17XXPvH9L90y5h+jgfHCE+Qdlsvy8qKEcU4VKxgjD+vA==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["arm64"],
-			"os": ["linux"],
-			"libc": ["glibc"],
 			"optional": true,
 		},
 
@@ -3038,15 +2906,6 @@
 			"optional": true,
 		},
 
-		"@rolldown/binding-linux-arm64-musl@1.2.19": {
-			"integrity": "sha512-K1SmQp3FFichn8oqrNIwvFoZ5wcvjC7goBzpaMNvLf9FZc+QB/QvLmnpJZgAAGHiD980tP8FZZnXk2K94rvlxg==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["arm64"],
-			"os": ["linux"],
-			"libc": ["musl"],
-			"optional": true,
-		},
-
 		"@rolldown/binding-linux-arm64-musl@1.3.4": {
 			"integrity": "sha512-Gr78X2ur/AgLCkmZgHffk/FerIX8S5zb/eII4bCcvJo0ANzeXhTShahdNbpnY6bpiszIAgIfiuKS9ziziWsamw==",
 			"engines": {"node": "^20.19.0 || >=22.12.0"},
@@ -3056,28 +2915,10 @@
 			"optional": true,
 		},
 
-		"@rolldown/binding-linux-ppc64-gnu@1.2.19": {
-			"integrity": "sha512-I0xwD57jP/3A7+5UPZin2w8Y7XHEmEM5zqpYZOcQ45MlNW6tUJUziymV3yRr7rL4vwyfEcRsRksC4a7Kc08p5Q==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["ppc64"],
-			"os": ["linux"],
-			"libc": ["glibc"],
-			"optional": true,
-		},
-
 		"@rolldown/binding-linux-ppc64-gnu@1.3.4": {
 			"integrity": "sha512-o9Wcn8nWrsQasaBRYM4d//FwhlBsTJYWkPVlhlt6FwzpwEoovY4IopRZjk5Fq3+ntRuSDORJjF/nA8sFeF2q6w==",
 			"engines": {"node": "^20.19.0 || >=22.12.0"},
 			"cpu": ["ppc64"],
-			"os": ["linux"],
-			"libc": ["glibc"],
-			"optional": true,
-		},
-
-		"@rolldown/binding-linux-s390x-gnu@1.2.19": {
-			"integrity": "sha512-BrtEHT24SNXj9HiXqy+s/kXiSiQGt6EKCPUlRirAoIioVxKGnbXBUEkbZASAei7iZJB0/Ynm+0JP00Ipx7AnSw==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["s390x"],
 			"os": ["linux"],
 			"libc": ["glibc"],
 			"optional": true,
@@ -3092,30 +2933,12 @@
 			"optional": true,
 		},
 
-		"@rolldown/binding-linux-x64-gnu@1.2.19": {
-			"integrity": "sha512-rm75/9DkHKeU2WnA8w4X94WGYgLlDCFCfkQC+4bguVJmC/jvDRv2B+2wLOYhyE0fVuv7//Ckk39OoOufyCu76Q==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["x64"],
-			"os": ["linux"],
-			"libc": ["glibc"],
-			"optional": true,
-		},
-
 		"@rolldown/binding-linux-x64-gnu@1.3.4": {
 			"integrity": "sha512-W9mGtTa0w4fWh8RLMNPyaEhhcuqUfO07Q4I1bBc4PDMNg7gQSw0yPQNQ3D0qwbkXwxbyL4YrIzc8n6k1vuFExQ==",
 			"engines": {"node": "^20.19.0 || >=22.12.0"},
 			"cpu": ["x64"],
 			"os": ["linux"],
 			"libc": ["glibc"],
-			"optional": true,
-		},
-
-		"@rolldown/binding-linux-x64-musl@1.2.19": {
-			"integrity": "sha512-irh/4+iYFM4GAzpluDErgjz89bj6NDtqqMAG/6O1LG38Ed3NpyebzCpcVNkFW8uhy+/3/BocUvnXDR33CXWe9A==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["x64"],
-			"os": ["linux"],
-			"libc": ["musl"],
 			"optional": true,
 		},
 
@@ -3128,32 +2951,12 @@
 			"optional": true,
 		},
 
-		"@rolldown/binding-openharmony-arm64@1.2.19": {
-			"integrity": "sha512-+KWTWNoPt+CfSq94CiceWu3yPE+QzkaG+phPyz9G60tmZLwfQkcA4AeksafzvJAw4pvg1mcd5a1TkUqVv0s4JA==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["arm64"],
-			"os": ["openharmony"],
-			"optional": true,
-		},
-
 		"@rolldown/binding-openharmony-arm64@1.3.4": {
 			"integrity": "sha512-TlD0FSZaC7o2B4NCe9V5N11ugTnhzTM9ksj4sgRLvrKosDzjEkvlsTX3ehkw4ZlPv8AADimZZTvJGEa16pfXug==",
 			"engines": {"node": "^20.19.0 || >=22.12.0"},
 			"cpu": ["arm64"],
 			"os": ["openharmony"],
 			"optional": true,
-		},
-
-		"@rolldown/binding-wasm32-wasi@1.2.19": {
-			"integrity": "sha512-7EH+skOsl5qpWnK0vzamgJFhOv1cwxQpsxm8tI883K9fur5c27p8q87fzEO6BbBPabA2/+s/zR63/pLc137iOg==",
-			"engines": {"node": "^20.19.0 || ^22.13.0 || >=23.5.0"},
-			"cpu": ["wasm32"],
-			"optional": true,
-			"dependencies": {
-				"@emnapi/core": "2.0.0-beta.2",
-				"@emnapi/runtime": "2.0.0-beta.2",
-				"@napi-rs/wasm-runtime": "1.2.6",
-			},
 		},
 
 		"@rolldown/binding-wasm32-wasi@1.3.4": {
@@ -3166,26 +2969,10 @@
 			},
 		},
 
-		"@rolldown/binding-win32-arm64-msvc@1.2.19": {
-			"integrity": "sha512-3Q1Yg1Q7tEvBWoZf5rFvG/GKZQPgwfru+p4wBajDfJFBs0SHCpL++dfTjW9gyAKd1T7ZpIYvdaUax7Pa/IhFVQ==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["arm64"],
-			"os": ["win32"],
-			"optional": true,
-		},
-
 		"@rolldown/binding-win32-arm64-msvc@1.3.4": {
 			"integrity": "sha512-8adGMrNtrdzi2WD1ozhYapER59gD8Q/DV6SCKJlyG2HqULPdeQUBvMa33lTsiEYwIqTZUaIU2MmvPp5f1wbtXA==",
 			"engines": {"node": "^20.19.0 || >=22.12.0"},
 			"cpu": ["arm64"],
-			"os": ["win32"],
-			"optional": true,
-		},
-
-		"@rolldown/binding-win32-x64-msvc@1.2.19": {
-			"integrity": "sha512-y/sqRRc6d7hECzOFc5n3LSeqctmIp9mMjY1Kq4s14uLPd/LZ4z7i1zrW6fMtp2mPeuQIC4e6ULMcwQzMomqQag==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"cpu": ["x64"],
 			"os": ["win32"],
 			"optional": true,
 		},
@@ -3246,9 +3033,13 @@
 				},
 				"rolldown": {
 					"specifier": ">=1.0.0",
+					"version": "1.3.4",
 					"optional": true,
 				},
-				"unhead": "^3.5.3",
+				"unhead": {
+					"specifier": "^3.5.3",
+					"version": "3.5.3",
+				},
 				"vite": {
 					"specifier": ">=6.4.6",
 					"version": "8.4.0",
@@ -3264,31 +3055,6 @@
 				"oxc-walker": "1.1.1",
 				"unplugin": "3.7.0",
 			},
-			"snapshots": [
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.2.19",
-						},
-						"unhead": {
-							"version": "3.5.3",
-							"with": {
-								"rolldown": "1.3.4",
-							},
-						},
-					},
-				},
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.3.4",
-						},
-						"unhead": {
-							"version": "3.5.3",
-						},
-					},
-				},
-			],
 		},
 
 		"@unhead/vue@3.5.3": {
@@ -3310,6 +3076,10 @@
 					"version": "0.140.0",
 					"below": true,
 				},
+				"rolldown": {
+					"version": "1.3.4",
+					"below": true,
+				},
 				"vite": {
 					"specifier": ">=6.4.6",
 					"version": "8.4.0",
@@ -3325,38 +3095,10 @@
 				},
 			},
 			"dependencies": {
+				"@unhead/bundler": "3.5.3",
 				"unhead": "3.5.3",
 				"unplugin": "3.7.0",
 			},
-			"snapshots": [
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.2.19",
-							"below": true,
-						},
-					},
-					"dependencies": {
-						"@unhead/bundler": {
-							"version": "3.5.3",
-							"with": {
-								"rolldown": "1.2.19",
-							},
-						},
-					},
-				},
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.3.4",
-							"below": true,
-						},
-					},
-					"dependencies": {
-						"@unhead/bundler": "3.5.3",
-					},
-				},
-			],
 		},
 
 		"@vitejs/plugin-legacy@8.2.4": {
@@ -4249,6 +3991,10 @@
 					"version": "0.27.4",
 					"below": true,
 				},
+				"rolldown": {
+					"version": "1.3.4",
+					"below": true,
+				},
 				"vite": {
 					"version": "8.4.0",
 					"below": true,
@@ -4261,24 +4007,6 @@
 				"unplugin": "3.7.0",
 				"unplugin-utils": "0.3.2",
 			},
-			"snapshots": [
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.2.19",
-							"below": true,
-						},
-					},
-				},
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.3.4",
-							"below": true,
-						},
-					},
-				},
-			],
 		},
 
 		"iron-webcrypto@2.0.0": {
@@ -4624,8 +4352,8 @@
 			},
 		},
 
-		"nuxt-nightly@5.0.0-2611251439-b19192b": {
-			"integrity": "sha512-UlxFnKiFLY4qgdRhBEG5g67zt7wIbIz3r13jG6Xrv/7L61LTb1D69O1R/dE1EB3FhxLetbnVKY4rS9w3KeD1fA==",
+		"nuxt-nightly@5.0.0-2611271904-f3ff1d5": {
+			"integrity": "sha512-MjcYpIrFax2+1c9AnaL1JHtRL0FrcM0e4GgwI2HSiNEIyBhU0tqXAU2co0Vz+68knfrTOpgm8W/gUrHrudSKPQ==",
 			"engines": {"node": "^22.22.0 || ^24.15.0 || >=26.0.0"},
 			"hasBin": true,
 			"peerDependencies": {
@@ -4700,8 +4428,8 @@
 					"below": true,
 				},
 				"nuxt": {
-					"specifier": "npm:nuxt-nightly@5.0.0-2611251439-b19192b",
-					"version": "nuxt-nightly@5.0.0-2611251439-b19192b",
+					"specifier": "npm:nuxt-nightly@5.0.0-2611271904-f3ff1d5",
+					"version": "nuxt-nightly@5.0.0-2611271904-f3ff1d5",
 				},
 				"oxc-parser": {
 					"version": "0.140.0",
@@ -4739,14 +4467,14 @@
 			"dependencies": {
 				"@dxup/nuxt": "0.5.11",
 				"@jridgewell/trace-mapping": "0.3.31",
-				"@nuxt/cli": "@nuxt/cli-nightly@4.1.0-2611281345-d545d99",
+				"@nuxt/cli": "@nuxt/cli-nightly@4.1.1-2611292259-9fed859",
 				"@nuxt/devtools-onboard": "4.2.2",
-				"@nuxt/kit": "@nuxt/kit-nightly@5.0.0-2611251439-b19192b",
-				"@nuxt/nitro-server": "@nuxt/nitro-server-nightly@5.0.0-2611251439-b19192b",
-				"@nuxt/schema": "@nuxt/schema-nightly@5.0.0-2611251439-b19192b",
+				"@nuxt/kit": "@nuxt/kit-nightly@5.0.0-2611271904-f3ff1d5",
+				"@nuxt/nitro-server": "@nuxt/nitro-server-nightly@5.0.0-2611271904-f3ff1d5",
+				"@nuxt/schema": "@nuxt/schema-nightly@5.0.0-2611271904-f3ff1d5",
 				"@nuxt/telemetry": "2.9.1",
-				"@nuxt/vite-builder": "@nuxt/vite-builder-nightly@5.0.0-2611251439-b19192b",
-				"@nuxt/vite-server": "@nuxt/vite-server-nightly@5.0.0-2611251439-b19192b",
+				"@nuxt/vite-builder": "@nuxt/vite-builder-nightly@5.0.0-2611271904-f3ff1d5",
+				"@nuxt/vite-server": "@nuxt/vite-server-nightly@5.0.0-2611271904-f3ff1d5",
 				"@unhead/vue": "3.5.3",
 				"@vue/shared": "3.5.46",
 				"chokidar": "6.0.0",
@@ -4875,25 +4603,10 @@
 				},
 				"rolldown": {
 					"specifier": ">=1.0.0",
+					"version": "1.3.4",
 					"optional": true,
 				},
 			},
-			"snapshots": [
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.2.19",
-						},
-					},
-				},
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.3.4",
-						},
-					},
-				},
-			],
 		},
 
 		"package-manager-detector@1.9.0": {
@@ -5459,34 +5172,6 @@
 			},
 		},
 
-		"rolldown@1.2.19": {
-			"integrity": "sha512-QIiV1J9d0pzN4jeeTH4sjPy0AZ6cAy2cG0ExeoE1+U8Rvj+hR3gYkokx0YbeUNGlZqiQJJ2utcETe0oKXwzsuA==",
-			"engines": {"node": "^20.19.0 || >=22.12.0"},
-			"hasBin": true,
-			"dependencies": {
-				"@oxc-project/types": "0.156.0",
-				"@rolldown/pluginutils": "1.0.1",
-			},
-			"optionalDependencies": {
-				"@rolldown/binding-android-arm-eabi": "1.2.19",
-				"@rolldown/binding-android-arm64": "1.2.19",
-				"@rolldown/binding-darwin-arm64": "1.2.19",
-				"@rolldown/binding-darwin-x64": "1.2.19",
-				"@rolldown/binding-freebsd-x64": "1.2.19",
-				"@rolldown/binding-linux-arm-gnueabihf": "1.2.19",
-				"@rolldown/binding-linux-arm64-gnu": "1.2.19",
-				"@rolldown/binding-linux-arm64-musl": "1.2.19",
-				"@rolldown/binding-linux-ppc64-gnu": "1.2.19",
-				"@rolldown/binding-linux-s390x-gnu": "1.2.19",
-				"@rolldown/binding-linux-x64-gnu": "1.2.19",
-				"@rolldown/binding-linux-x64-musl": "1.2.19",
-				"@rolldown/binding-openharmony-arm64": "1.2.19",
-				"@rolldown/binding-wasm32-wasi": "1.2.19",
-				"@rolldown/binding-win32-arm64-msvc": "1.2.19",
-				"@rolldown/binding-win32-x64-msvc": "1.2.19",
-			},
-		},
-
 		"rolldown@1.3.4": {
 			"integrity": "sha512-p2rq4bfBmF0M6yaR8+A89fbkBQynZI2fxUW4G07eq9kpctAkpo7q5BZ4X4Mo4XZ7HHROu33cX9PeopUFN6u+2Q==",
 			"engines": {"node": "^20.19.0 || >=22.12.0"},
@@ -5698,41 +5383,15 @@
 				},
 				"rolldown": {
 					"specifier": "^1.1.5",
+					"version": "1.3.4",
 					"optional": true,
 				},
 				"unplugin": {
 					"specifier": "^3.3.0",
+					"version": "3.7.0",
 					"optional": true,
 				},
 			},
-			"snapshots": [
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.2.19",
-						},
-						"unplugin": {
-							"version": "3.7.0",
-							"with": {
-								"rolldown": "1.2.19",
-							},
-						},
-					},
-				},
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.3.4",
-						},
-						"unplugin": {
-							"version": "3.7.0",
-							"with": {
-								"rolldown": "1.3.4",
-							},
-						},
-					},
-				},
-			],
 		},
 
 		"unenv@2.0.0-rc.25": {
@@ -5749,6 +5408,10 @@
 					"version": "0.27.4",
 					"below": true,
 				},
+				"rolldown": {
+					"version": "1.3.4",
+					"below": true,
+				},
 				"vite": {
 					"specifier": ">=6.4.6",
 					"version": "8.4.0",
@@ -5759,24 +5422,6 @@
 				"hookable": "6.1.2",
 				"unplugin": "3.7.0",
 			},
-			"snapshots": [
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.2.19",
-							"below": true,
-						},
-					},
-				},
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.3.4",
-							"below": true,
-						},
-					},
-				},
-			],
 		},
 
 		"unicode-canonical-property-names-ecmascript@2.0.1": {
@@ -5823,6 +5468,7 @@
 				},
 				"rolldown": {
 					"specifier": "^1.0.0",
+					"version": "1.3.4",
 					"optional": true,
 				},
 				"vite": {
@@ -5845,22 +5491,6 @@
 				"unplugin": "3.7.0",
 				"unplugin-utils": "0.3.2",
 			},
-			"snapshots": [
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.2.19",
-						},
-					},
-				},
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.3.4",
-						},
-					},
-				},
-			],
 		},
 
 		"unplugin-utils@0.3.2": {
@@ -5899,6 +5529,7 @@
 				},
 				"rolldown": {
 					"specifier": "*",
+					"version": "1.3.4",
 					"optional": true,
 				},
 				"rollup": {
@@ -5925,22 +5556,6 @@
 				"picomatch": "4.0.7",
 				"webpack-virtual-modules": "0.6.2",
 			},
-			"snapshots": [
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.2.19",
-						},
-					},
-				},
-				{
-					"peerDependencies": {
-						"rolldown": {
-							"version": "1.3.4",
-						},
-					},
-				},
-			],
 		},
 
 		"unrouting@0.3.3": {

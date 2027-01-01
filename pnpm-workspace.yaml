@@ -49,7 +49,7 @@ allowBuilds:
 
 catalogs:
   dev:
-    '@antfu/eslint-config': ^10.0.0
+    '@antfu/eslint-config': ^11.0.0
     '@nuxt/devtools': 4.2.2
     '@nuxt/eslint-config': ^1.17.0
     '@nuxt/module-builder': ^1.0.4
